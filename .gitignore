@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.next/
+.angular/
+out-tsc/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+
+# Otros archivos
+*.log
+.DS_Store
+.vscode/
